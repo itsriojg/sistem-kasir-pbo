@@ -16,3 +16,4 @@ Sistem Kasir / Point of Sale Toko
 
 ## Status
 Tahap 1 — inisialisasi kelompok, tema, dan repositori.
+Tahap 2 — analisis dan desain (kebutuhan fungsional, use case diagram, dan class diagram).
