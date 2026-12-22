@@ -9,11 +9,10 @@ Sistem Kasir / Point of Sale Toko
 
 | Nama | NIM | Tugas |
 |---|---|---|
-| Rio Julian Gunawan | 25130210079 | mengelola repo Git, arsitektur inti, model dan controller utama, integrasi aplikasi, README, dan laporan |
-| Akbar Yudistrianto | 25130210113 | Model data master dan repository SQLite, skema database, CRUD, dan seed data |
-| Ariel Rivaldi Marpaung | 25130210017 | Model pembayaran dan diskon, exception kustom, serta controller pembayaran |
-| Muhammad Fathur Rizki | 25130210062 | GUI login dan data produk serta controller event |
-| Stipen Swandi Gultom | 25130210090 | GUI serta controller halaman riwayat dan laporan, ekspor CSV/JSON, log aktivitas |
+| Rio Julian Gunawan | 25130210079 | mengelola repo Git, arsitektur inti, model dan controller utama, model pembayaran dan factory, integrasi aplikasi, README, dan laporan |
+| Akbar Yudistrianto | 25130210113 | Model data master, repository SQLite, skema database, CRUD, seed data, dan model diskon |
+| Muhammad Fathur Rizki | 25130210062 | GUI login dan data produk, controller event, serta controller pembayaran |
+| Stipen Swandi Gultom | 25130210090 | GUI serta controller halaman riwayat dan laporan, ekspor CSV/JSON, log aktivitas, serta exception kustom |
 
 ## Status
 Tahap 1 — inisialisasi kelompok, tema, dan repositori.
